@@ -1,0 +1,16 @@
+{
+  "name": "sw-l5-written",
+  "version": "0.1.0",
+  "private": true,
+  "description": "일학습병행 SW개발_L5 지필평가 문제풀이 (로컬 전용)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "validate": "node scripts/validate-questions.mjs data/parts",
+    "verify:evidence": "python -I scripts/verify_evidence.py data/parts"
+  }
+}
