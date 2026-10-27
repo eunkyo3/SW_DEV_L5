@@ -1,0 +1,12 @@
+# 원본 자료(큐넷 공개자료, 교육훈련기준, NCS 학습모듈 PDF·HWP)는 용량과 저작권 때문에 올리지 않는다
+docs/
+
+# 사용자 계정과 풀이 기록 DB
+site/data/*.db
+site/data/*.db-*
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
