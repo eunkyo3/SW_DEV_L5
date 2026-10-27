@@ -1,0 +1,111 @@
+[
+  {
+    "id": "etc-ex-001",
+    "unit": "etc",
+    "type": "ox",
+    "question": "다음 자바 언어에 대한 내용이 옳으면 O, 틀리면 X를 쓰시오.\n\nfor(;;) System.out.println(\"나라사랑\"); //결과 출력은 \"나라사랑\" 무한반복 출력이다.",
+    "answer": "O",
+    "explanation": "for 문의 초기식, 조건식, 증감식을 모두 생략하면 조건이 항상 참으로 처리되어 무한 반복한다. 지필 4개 능력단위 범위 밖의 문항으로, 공개자료에 정답이 없어 자바 언어 규칙으로 정답을 적었다.",
+    "source": {
+      "kind": "official_example",
+      "file": "[공개자료]SW개발_L5_25V2.pdf",
+      "page": 2,
+      "originalRef": "1) 진위형 문항1"
+    },
+    "verified": false,
+    "answerUncertain": false
+  },
+  {
+    "id": "etc-ex-002",
+    "unit": "etc",
+    "type": "choice",
+    "question": "다음 【보기】에서 반복문에 해당하는 명령어 3가지만 골라 쓰시오.",
+    "options": [
+      "while",
+      "switch",
+      "if",
+      "exit",
+      "for",
+      "do - while"
+    ],
+    "pickCount": 3,
+    "answer": [
+      "while",
+      "for",
+      "do - while"
+    ],
+    "explanation": "while, for, do-while은 반복문이고 switch, if는 조건문이다. 지필 4개 능력단위 범위 밖의 문항으로, 공개자료에 정답이 없어 자바 언어 규칙으로 정답을 적었다.",
+    "source": {
+      "kind": "official_example",
+      "file": "[공개자료]SW개발_L5_25V2.pdf",
+      "page": 2,
+      "originalRef": "2) 선다형 문항1"
+    },
+    "verified": false,
+    "answerUncertain": false
+  },
+  {
+    "id": "etc-ex-003",
+    "unit": "etc",
+    "type": "fill",
+    "question": "빈 칸 (     ) 안에 들어갈 알맞은 용어를 쓰시오.\n\nJSON의 자료형 중 문자열은 (     )(으)로 묶어야 한다.",
+    "answer": [
+      [
+        "큰따옴표",
+        "큰 따옴표",
+        "쌍따옴표",
+        "겹따옴표",
+        "\"\"",
+        "\"",
+        "double quotation",
+        "double quote"
+      ]
+    ],
+    "orderMatters": true,
+    "explanation": "JSON 문자열은 반드시 큰따옴표(\")로 묶는다. 작은따옴표는 허용되지 않는다. 지필 4개 능력단위 범위 밖의 문항으로, 공개자료에 정답이 없어 JSON 표준(RFC 8259)으로 정답을 적었다.",
+    "source": {
+      "kind": "official_example",
+      "file": "[공개자료]SW개발_L5_25V2.pdf",
+      "page": 4,
+      "originalRef": "5) 완성형 문항1"
+    },
+    "verified": false,
+    "answerUncertain": false
+  },
+  {
+    "id": "etc-ex-004",
+    "unit": "etc",
+    "type": "multi",
+    "question": "자바 프로그램을 작성할 때 가장 적합한 자료형을 선택하여 사용하고자 할 때 빈 칸 안에 알맞은 자료형을 각각 쓰시오.\n\n• 우리나라 인구수 ( ① )\n• 100인 이하의 슈퍼마켓 직원 수 ( ② )\n• 전체인구 중 노인층 비율(%) ( ③ )",
+    "blankLabels": [
+      "①",
+      "②",
+      "③"
+    ],
+    "answer": [
+      [
+        "int",
+        "long"
+      ],
+      [
+        "byte",
+        "short",
+        "int"
+      ],
+      [
+        "double",
+        "float"
+      ]
+    ],
+    "orderMatters": true,
+    "explanation": "인구수(약 5천만)는 int 범위(약 21억)에 들어가고, 100 이하의 수는 byte(-128~127)로 충분하며, 비율은 실수형(double 또는 float)이 맞다. 공개자료에 공식 정답이 없어 출제 의도가 '가장 작은 자료형'인지 '일반적인 자료형'인지 알 수 없으므로 여러 답을 허용했다.",
+    "source": {
+      "kind": "official_example",
+      "file": "[공개자료]SW개발_L5_25V2.pdf",
+      "page": 4,
+      "originalRef": "6) 복수단답형 문항1"
+    },
+    "verified": false,
+    "answerUncertain": true
+  }
+]
